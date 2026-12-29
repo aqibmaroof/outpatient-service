@@ -9,8 +9,13 @@ export default function Header() {
   return (
     <header id="top" className="absolute inset-x-0 top-0 z-30">
       {/* Contact bar */}
-      <div className="border-b border-white/15 py-2 text-center text-sm text-white/90">
-        Contact Us: <span className="font-semibold">{site.phone}</span>
+      <div className="flex flex-wrap items-center justify-center gap-x-4 border-b border-white/15 px-4 py-2 text-xs text-white/90 sm:gap-x-6 sm:text-sm">
+        <span className="whitespace-nowrap">
+          Contact Us: <span className="font-semibold">{site.phone}</span>
+        </span>
+        <span className="whitespace-nowrap">
+          Fax: <span className="font-semibold">{site.faxNumber}</span>
+        </span>
       </div>
 
       {/* Navigation */}

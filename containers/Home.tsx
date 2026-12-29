@@ -7,7 +7,7 @@ import ServiceCard from "@/components/ServiceCard";
 import TestimonialCard from "@/components/TestimonialCard";
 import CtaBand from "@/components/CtaBand";
 import AssistanceBand from "@/components/AssistanceBand";
-import { IconPin, IconPhone } from "@/components/icons";
+import { IconFax, IconPin, IconPhone } from "@/components/icons";
 import { site } from "@/lib/site";
 
 export default function Home() {
@@ -40,10 +40,16 @@ export default function Home() {
                 <IconPin className="h-4 w-4" />
                 {site.address}
               </span>
-              <span className="inline-flex items-center gap-2">
-                <IconPhone className="h-4 w-4" />
-                {site.phone}
-              </span>
+              <div className="flex flex-col gap-4 sm:items-end sm:gap-2 lg:flex-row lg:items-center lg:gap-8">
+                <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <IconPhone className="h-4 w-4" />
+                  Phone: {site.phone}
+                </span>
+                <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <IconFax className="h-4 w-4" />
+                  Fax: {site.faxNumber}
+                </span>
+              </div>
             </div>
           </div>
         </Container>

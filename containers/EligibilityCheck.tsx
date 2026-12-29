@@ -98,7 +98,10 @@ export default function EligibilityCheck() {
               >
                 {site.phone}
               </a>{" "}
-              — Monday through Friday, 9:00 AM to 5:00 PM.
+              — Monday through Friday, 9:00 AM to 5:00 PM. Fax:{" "}
+              <span className="whitespace-nowrap font-medium text-ink">
+                {site.faxNumber}
+              </span>
             </p>
           </div>
         </Container>

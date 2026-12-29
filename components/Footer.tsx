@@ -17,7 +17,8 @@ export default function Footer() {
             <p className="mt-5 text-sm leading-relaxed text-slate-500">
               {site.address}
             </p>
-            <p className="mt-4 text-sm text-slate-500">{site.phone}</p>
+            <p className="mt-4 text-sm text-slate-500">Phone: {site.phone}</p>
+            <p className="mt-1 text-sm text-slate-500">Fax: {site.faxNumber}</p>
           </div>
 
           {/* Link columns */}

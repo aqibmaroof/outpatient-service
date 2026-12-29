@@ -104,7 +104,7 @@ export default function EligibilityResultCard({
       </h3>
       <ol className="mt-4 space-y-4">
         {[
-          `Call us at ${site.phone} or request an appointment online — most patients are seen within a few days.`,
+          `Call us at ${site.phone}, fax us at ${site.faxNumber}, or request an appointment online — most patients are seen within a few days.`,
           "Your initial evaluation takes about 45–60 minutes. Wear loose, comfortable clothing.",
           "Bring a photo ID, your insurance card, and any referral or imaging reports you have.",
         ].map((step, index) => (
@@ -150,6 +150,9 @@ export default function EligibilityResultCard({
           Call {site.phone}
         </a>
       </div>
+      <p className="mt-4 text-sm text-slate-500">
+        Fax: <span className="font-medium text-ink">{site.faxNumber}</span>
+      </p>
 
       <button
         type="button"
